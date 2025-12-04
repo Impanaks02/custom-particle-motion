@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Nebula Weaver",
+  "description": "A real-time, interactive 3D particle system powered by Google Gemini. Describe a scene or emotion, and watch the AI generate a unique visual experience using Three.js.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
